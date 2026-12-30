@@ -1,4 +1,6 @@
+
 STM32L476RG I2C Driver for MPU-6050 and Readout via UART
+<img width="3000" height="4000" alt="1" src="https://github.com/user-attachments/assets/77c56313-a1fb-440a-a471-af6dbb38664c" />
 
 
 
