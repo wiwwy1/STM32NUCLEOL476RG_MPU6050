@@ -6,7 +6,7 @@ STM32L476RG I2C Driver for MPU-6050 and Readout via UART
 
 In this project an STM32L476RG was used to acquire measurements via I2C from the MPU-6050 sensor.
 
-The firmware was written in C on the STM32CubeIDE with reference to the Register Map and description, as well as the product specification of the sensor, without using external libraries.
+The firmware was written in C (Core/Src/main.c) on the STM32CubeIDE with reference to the Register Map and description, as well as the product specification of the sensor, without using external libraries.
 
 First the sensor was woken up from sleep mode and configured, and then the measurements are read out continuously via UART on the PC.
 
